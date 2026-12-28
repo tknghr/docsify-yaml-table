@@ -1,6 +1,6 @@
 {
   "name": "@tknghr/docsify-yaml-table",
-  "version": "0.5.12",
+  "version": "0.5.13",
   "description": "Docsify YAML table plugin",
   "main": "dist/docsify-yaml-table.min.js",
   "module": "src/index.js",
@@ -41,7 +41,7 @@
   "overrides": {
     "serialize-javascript": "^7.1.4",
     "source-map-js": "^1.2.2",
-    "minimatch": "^11.0.1",
+    "minimatch": "^11.0.10",
     "glob": "^14.0.2"
   },
   "volta": {
