@@ -4,7 +4,7 @@ Use this when bumping deps or cutting a release for `@tknghr/docsify-yaml-table`
 
 ## Current version
 
-- Package / latest GitHub release: **v0.5.12** (as of 2026-11-14; release may still be pending after merge)
+- Package / latest GitHub release: **v0.5.13** (as of 2026-12-28; release may still be pending after merge)
 
 ## Routine update flow
 
